@@ -175,6 +175,8 @@ button, input, textarea { font: inherit; }
 .contact-form { display: grid; gap: 18px; }
 .contact-form label { display: grid; gap: 8px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .contact-form input, .contact-form textarea { width: 100%; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--text); padding: 10px 0 12px; outline: none; resize: vertical; }
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { font-size: 13px; color: var(--muted); opacity: .85; }
 .contact-form input:focus, .contact-form textarea:focus { border-bottom-color: var(--accent); }
 .contact-form .button { width: fit-content; margin-top: 8px; }
 .form-notice { min-height: 20px; color: var(--accent); font-size: 12px; margin: 0; }
