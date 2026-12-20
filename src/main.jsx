@@ -219,7 +219,7 @@ function App() {
                 <h2>Let’s work<br />together.</h2>
                 <p>Available for internships, entry-level roles and project collaborations.</p>
                 <div className="contact-links">
-                  <a href="mailto:yourname@gmail.com"><Icon name="mail" /> yourname@gmail.com</a>
+                  <a href="mailto:sujalchhetrikarki@gmail.com"><Icon name="mail" /> sujalchhetrikarki@gmail.com</a>
                   <a href="tel:+9779845808198"><Icon name="phone" /> +977 9845808198</a>
                 </div>
               </div>
