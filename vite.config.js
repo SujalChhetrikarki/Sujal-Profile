@@ -1,7 +1,17 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import { copyFileSync } from "node:fs";
+import { resolve } from "node:path";
 
 export default defineConfig({
-  plugins: [react()],
   publicDir: "assets",
+  plugins: [
+    react(),
+    {
+      name: "copy-custom-domain",
+      closeBundle() {
+        copyFileSync(resolve("CNAME"), resolve("dist", "CNAME"));
+      },
+    },
+  ],
 });

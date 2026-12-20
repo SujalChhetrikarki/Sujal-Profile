@@ -6,29 +6,29 @@ const projects = [
   {
     title: "T-shirt Shopping System",
     description: "A PHP-based shopping experience with product browsing and an order workflow.",
-    image: "/assets/img/PROJECT 1.png",
-    href: "/assets/T-shirt Shopping System.pdf",
+    image: "/img/PROJECT 1.png",
+    href: "/T-shirt Shopping System.pdf",
     action: "View details",
   },
   {
     title: "Student Performance Evaluation",
     description: "A structured system for recording, evaluating and reviewing student performance.",
-    image: "/assets/img/PROJECT 3.png",
-    href: "/assets/Student Performance Evaluation System.pdf",
+    image: "/img/PROJECT 3.png",
+    href: "/Student Performance Evaluation System.pdf",
     action: "View details",
   },
   {
     title: "Personal Portfolio",
     description: "A responsive portfolio designed to present skills, projects and contact information clearly.",
     image: "/assets/img/PROJECT 2.png",
-    href: "/assets/profile.html",
+    href: "/profile.html",
     action: "View project",
   },
   {
     title: "7th Semester Internship Report",
     description: "Frontend development internship report covering React, responsive UI, project work and professional learning at Stratigo Collectives.",
-    image: "/assets/img/Internship Report.png",
-    href: "/assets/Sujal Chhetri Karki Internship Report.pdf",
+    image: "/img/Internship Report.png",
+    href: "/Sujal Chhetri Karki Internship Report.pdf",
     action: "View report",
   },
 ];
@@ -128,12 +128,12 @@ function App() {
               <p className="intro">IT enthusiast focused on creating clear, useful and accessible web experiences.</p>
               <div className="hero-actions">
                 <a className="button primary" href="#contact">Get in touch <Icon name="arrow" /></a>
-                <a className="button secondary" href="/assets/Sujal_Chhetri_Karki_CV.pdf" download>Download CV <Icon name="download" /></a>
+                <a className="button secondary" href="/Sujal_Chhetri_Karki_CV.pdf" download>Download CV <Icon name="download" /></a>
               </div>
             </div>
             <div className="portrait-wrap">
               <div className="portrait-frame">
-                <img src="/assets/img/Screenshot_2025-03-20_160318-removebg-preview.png" alt="Sujal Chhetri Karki" />
+                <img src="/img/Screenshot_2025-03-20_160318-removebg-preview.png" alt="Sujal Chhetri Karki" />
               </div>
               <div className="status-card">
                 <span className="status-dot"></span>
