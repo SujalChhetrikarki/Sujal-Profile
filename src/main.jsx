@@ -51,6 +51,7 @@ function Icon({ name, size = 18 }) {
     github: <><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.3-.36 6.8-1.62 6.8-7A5.4 5.4 0 0 0 19.35 3.8 5.1 5.1 0 0 0 19.2 0S18.06-.34 15 1.48a13.4 13.4 0 0 0-7 0C4.94-.34 3.8 0 3.8 0a5.1 5.1 0 0 0-.15 3.8A5.4 5.4 0 0 0 2.2 7.5c0 5.37 3.5 6.64 6.8 7A4.8 4.8 0 0 0 8 18v4"/><path d="M8 19c-3 .92-3-1.5-4-2"/></>,
     linkedin: <><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2"/><path d="M11 21V9h4v2c1-1.5 5-1.5 5 3v7h-4v-6c0-2-5-2-5 0v6"/></>,
     instagram: <><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></>,
+    facebook: <path d="M14 8h3V4h-3c-3.31 0-6 2.69-6 6v2H5v4h3v6h4v-6h3l1-4h-4v-2c0-1.1.9-2 2-2z"/>,
     moon: <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>,
     sun: <><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></>,
   };
@@ -70,7 +71,7 @@ function Header({ dark, setDark }) {
   return (
     <header className="header">
       <div className="nav-shell">
-        <a className="brand" href="#home" onClick={() => setOpen(false)}>SC<span>.</span></a>
+        <a className="brand" href="#home" onClick={() => setOpen(false)}>SCK<span>.</span></a>
         <nav className={open ? "nav open" : "nav"} aria-label="Main navigation">
           {links.map((link) => (
             <a key={link} href={`#${link.toLowerCase()}`} onClick={() => setOpen(false)}>{link}</a>
@@ -237,12 +238,13 @@ function App() {
 
       <footer>
         <div className="page-shell footer-grid">
-          <a className="brand" href="#home">SC<span>.</span></a>
+          <a className="brand" href="#home">SCK<span>.</span></a>
           <p>© 2026 Sujal Chhetri Karki</p>
           <div className="socials">
-            <a href="https://github.com/SujalChhetrikarki" aria-label="GitHub"><Icon name="github" /></a>
-            <a href="https://www.linkedin.com/in/sujal-chhetri-karki-2466ba316/" aria-label="LinkedIn"><Icon name="linkedin" /></a>
-            <a href="https://www.instagram.com/sujal_karki_/" aria-label="Instagram"><Icon name="instagram" /></a>
+            <a href="https://github.com/SujalChhetrikarki" target="_blank" rel="noreferrer" aria-label="GitHub"><Icon name="github" /></a>
+            <a href="https://www.linkedin.com/in/sujal-chhetri-karki-2466ba316/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Icon name="linkedin" /></a>
+            <a href="https://www.instagram.com/sujal_chhetri_karki/" target="_blank" rel="noreferrer" aria-label="Instagram"><Icon name="instagram" /></a>
+            <a href="https://www.facebook.com/sujal.chhetri.karki" target="_blank" rel="noreferrer" aria-label="Facebook"><Icon name="facebook" /></a>
           </div>
         </div>
       </footer>
