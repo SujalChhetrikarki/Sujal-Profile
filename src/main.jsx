@@ -117,6 +117,10 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-grid page-shell">
+            <div className="hero-wordmark" aria-hidden="true">
+              <span>Perfect</span>
+              <strong>Portfolio</strong>
+            </div>
             <div className="hero-copy">
               <p className="eyebrow"><span></span> Available for opportunities</p>
               <h1>Sujal Chhetri<br /><em>Karki</em></h1>
