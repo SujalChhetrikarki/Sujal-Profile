@@ -31,6 +31,8 @@ const skills = [
   ["JavaScript", 65],
   ["PHP", 75],
   ["CMS", 85],
+  ["GitHub", 75],
+  ["Python", 75],
 ];
 
 function Icon({ name, size = 18 }) {
@@ -138,8 +140,8 @@ function App() {
               <div className="about-copy">
                 <p>I enjoy turning ideas into clean, responsive interfaces and solving practical problems through technology. My experience includes HTML, CSS, JavaScript, React, PHP and basic content management workflows.</p>
                 <div className="about-facts">
-                  <div><strong>2+</strong><span>Projects completed</span></div>
-                  <div><strong>1+</strong><span>Year learning</span></div>
+                  <div><strong>3+</strong><span>Projects completed</span></div>
+                  <div><strong>2+</strong><span>Years learning</span></div>
                 </div>
               </div>
             </div>
@@ -157,7 +159,7 @@ function App() {
                 <h3>Technical</h3>
                 <p>Focused on responsive front-end development and practical full-stack project fundamentals.</p>
                 <div className="tag-list">
-                  {["HTML5", "CSS3", "JavaScript", "PHP", "CMS", "Git"].map((tag) => <span key={tag}>{tag}</span>)}
+                  {["HTML5", "CSS3", "JavaScript", "PHP", "CMS", "Git", "GitHub", "Python"].map((tag) => <span key={tag}>{tag}</span>)}
                 </div>
               </div>
               <div className="skill-bars">
