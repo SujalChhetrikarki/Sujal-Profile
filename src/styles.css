@@ -43,7 +43,7 @@ body::after {
   border-radius: 50%;
   pointer-events: none;
   filter: blur(30px);
-  opacity: 0.14;
+  opacity: 0.08;
   animation: ambientFloat 18s ease-in-out infinite alternate;
 }
 body::before {
