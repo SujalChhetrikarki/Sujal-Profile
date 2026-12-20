@@ -98,9 +98,6 @@ button, input, textarea { font: inherit; }
 .hero { min-height: 690px; display: flex; align-items: center; padding-top: 72px; border-bottom: 1px solid var(--line); overflow: hidden; }
 .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 64px; }
 .hero-copy, .portrait-wrap { position: relative; z-index: 2; }
-.hero-wordmark { position: absolute; right: 62px; top: 50%; z-index: 0; transform: translateY(-50%); display: grid; gap: 2px; text-align: right; text-transform: uppercase; pointer-events: none; user-select: none; opacity: .065; }
-.hero-wordmark span { font-size: clamp(58px, 8vw, 112px); line-height: .72; font-weight: 500; letter-spacing: -.06em; }
-.hero-wordmark strong { font-size: clamp(54px, 7.5vw, 104px); line-height: .8; font-weight: 700; letter-spacing: -.07em; color: transparent; -webkit-text-stroke: 2px var(--text); }
 .eyebrow { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 13px; font-weight: 600; margin: 0 0 22px; }
 .eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: #2563eb; box-shadow: 0 0 0 0 var(--accent-soft); animation: availability-pulse 1.8s ease-out infinite; }
 
@@ -195,7 +192,6 @@ footer { height: 92px; }
   .hero-grid { grid-template-columns: 1fr 330px; gap: 28px; }
   .portrait-wrap { width: 300px; }
   .portrait-frame { height: 350px; }
-  .hero-wordmark { right: 12px; }
   .status-card { left: -20px; }
   .section-heading { grid-template-columns: 180px 1fr; }
   .about-grid { grid-template-columns: 180px 1fr 1fr; gap: 28px; }
@@ -220,9 +216,6 @@ footer { height: 92px; }
   .intro { font-size: 17px; }
   .portrait-wrap { width: 280px; max-width: 82%; justify-self: center; margin-top: 10px; }
   .portrait-frame { height: 350px; }
-  .hero-wordmark { right: -10px; top: 58%; }
-  .hero-wordmark span { font-size: 58px; }
-  .hero-wordmark strong { font-size: 54px; -webkit-text-stroke-width: 1px; }
   .status-card { left: 12px; bottom: 12px; }
   .section { padding: 76px 0; }
   .section-heading { grid-template-columns: 1fr; gap: 16px; margin-bottom: 40px; }
