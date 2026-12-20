@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
 :root {
   --bg: #f7f7f4;
@@ -26,7 +26,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body {
   margin: 0;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Poppins", sans-serif;
   background: var(--bg);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
@@ -86,7 +86,7 @@ button, input, textarea { font: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .nav-shell { width: min(1120px, calc(100% - 48px)); height: 100%; margin-inline: auto; display: flex; align-items: center; }
-.brand { font-family: "Manrope", sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -.06em; }
+.brand { font-family: "Poppins", sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -.06em; }
 .brand span { color: var(--accent); }
 .nav { margin-left: auto; display: flex; gap: 34px; }
 .nav a { color: var(--muted); font-size: 14px; font-weight: 500; }
@@ -110,7 +110,7 @@ button, input, textarea { font: inherit; }
   .eyebrow span { animation: none; box-shadow: 0 0 0 5px var(--accent-soft); }
   .status-dot { animation: none; box-shadow: 0 0 0 4px var(--accent-soft); }
 }
-.hero h1 { margin: 0; font-family: "Manrope", sans-serif; font-size: clamp(60px, 7vw, 92px); line-height: .91; letter-spacing: -.065em; font-weight: 600; }
+.hero h1 { margin: 0; font-family: "Poppins", sans-serif; font-size: clamp(60px, 7vw, 92px); line-height: .91; letter-spacing: -.065em; font-weight: 600; }
 .hero h1 em { color: var(--accent); font-style: normal; }
 .intro { max-width: 520px; margin: 28px 0 32px; color: var(--muted); font-size: 19px; line-height: 1.65; }
 .hero-actions { display: flex; gap: 12px; }
@@ -130,19 +130,19 @@ button, input, textarea { font: inherit; }
 .section { padding: 112px 0; border-bottom: 1px solid var(--line); }
 .section-heading { display: grid; grid-template-columns: 240px 1fr; align-items: start; margin-bottom: 58px; }
 .section-label { color: var(--accent); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; margin: 8px 0 0; }
-.section-heading h2, .contact-copy h2 { font-family: "Manrope", sans-serif; font-size: clamp(38px, 5vw, 58px); line-height: 1.05; letter-spacing: -.045em; margin: 0; }
+.section-heading h2, .contact-copy h2 { font-family: "Poppins", sans-serif; font-size: clamp(38px, 5vw, 58px); line-height: 1.05; letter-spacing: -.045em; margin: 0; }
 .about-grid { display: grid; grid-template-columns: 240px 1fr 1fr; gap: 48px; }
 .about-lead { grid-column: 2; margin: 0; font-size: 24px; line-height: 1.45; letter-spacing: -.02em; }
 .about-copy { grid-column: 3; }
 .about-copy > p { color: var(--muted); line-height: 1.8; margin: 0 0 28px; }
 .about-facts { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); padding-top: 22px; }
 .about-facts div { display: grid; gap: 3px; }
-.about-facts strong { font-family: "Manrope", sans-serif; font-size: 28px; }
+.about-facts strong { font-family: "Poppins", sans-serif; font-size: 28px; }
 .about-facts span { color: var(--muted); font-size: 12px; }
 
 .skills-section { background: var(--surface); }
 .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; }
-.skill-summary h3 { font-family: "Manrope", sans-serif; margin: 0 0 14px; font-size: 22px; }
+.skill-summary h3 { font-family: "Poppins", sans-serif; margin: 0 0 14px; font-size: 22px; }
 .skill-summary p { max-width: 430px; color: var(--muted); line-height: 1.75; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
 .tag-list span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font-size: 12px; }
@@ -162,7 +162,7 @@ button, input, textarea { font: inherit; }
 .project-card:hover .project-image img { transform: scale(1.025); }
 .project-number { position: absolute; top: 12px; left: 12px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); font-size: 11px; font-weight: 700; }
 .project-copy { padding-top: 18px; }
-.project-copy h3 { margin: 0 0 8px; font-family: "Manrope", sans-serif; font-size: 19px; }
+.project-copy h3 { margin: 0 0 8px; font-family: "Poppins", sans-serif; font-size: 19px; }
 .project-copy p { min-height: 66px; color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0 0 12px; }
 .project-copy a { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; border-bottom: 1px solid var(--text); padding-bottom: 3px; }
 
