@@ -4,6 +4,7 @@ import { copyFileSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
 
 export default defineConfig({
+  base: "./",
   publicDir: "assets",
   plugins: [
     react(),
