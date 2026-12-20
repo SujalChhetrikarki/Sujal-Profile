@@ -1,14 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
 :root {
-  --bg: #f7f7f4;
+  --bg: #ffffff;
   --surface: #ffffff;
   --text: #171916;
   --muted: #687068;
-  --line: #dde0da;
+  --line: #e3e6e1;
   --accent: #315d42;
-  --accent-soft: #e8eee9;
-  --header: rgba(247, 247, 244, 0.92);
+  --accent-soft: #edf3ef;
+  --header: rgba(255, 255, 255, 0.92);
 }
 
 :root[data-theme="dark"] {

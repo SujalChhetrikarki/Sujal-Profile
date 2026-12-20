@@ -24,6 +24,13 @@ const projects = [
     href: "/assets/profile.html",
     action: "View project",
   },
+  {
+    title: "7th Semester Internship Report",
+    description: "Frontend development internship report covering React, responsive UI, project work and professional learning at Stratigo Collectives.",
+    image: "/assets/img/Internship Report.png",
+    href: "/assets/Sujal Chhetri Karki Internship Report.pdf",
+    action: "View report",
+  },
 ];
 
 const skills = [
@@ -140,7 +147,7 @@ function App() {
               <div className="about-copy">
                 <p>I enjoy turning ideas into clean, responsive interfaces and solving practical problems through technology. My experience includes HTML, CSS, JavaScript, React, PHP and basic content management workflows.</p>
                 <div className="about-facts">
-                  <div><strong>3+</strong><span>Projects completed</span></div>
+                  <div><strong>4+</strong><span>Projects completed</span></div>
                   <div><strong>2+</strong><span>Years learning</span></div>
                 </div>
               </div>
