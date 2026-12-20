@@ -215,13 +215,13 @@ function App() {
                 <h2>Let’s work<br />together.</h2>
                 <p>Available for internships, entry-level roles and project collaborations.</p>
                 <div className="contact-links">
-                  <a href="mailto:yourmail@gmail.com"><Icon name="mail" /> yourmail@gmail.com</a>
+                  <a href="mailto:yourname@gmail.com"><Icon name="mail" /> yourname@gmail.com</a>
                   <a href="tel:+9779845808198"><Icon name="phone" /> +977 9845808198</a>
                 </div>
               </div>
               <form className="contact-form" onSubmit={sendMessage}>
                 <label>Name<input name="name" placeholder="Your name" required /></label>
-                <label>Email<input name="email" type="email" placeholder="yourmail@gmail.com" required /></label>
+                <label>Email<input name="email" type="email" placeholder="yourname@gmail.com" required /></label>
                 <label>Message<textarea name="message" rows="5" placeholder="Tell me about your project" required /></label>
                 <button className="button primary" type="submit">Send message <Icon name="arrow" /></button>
                 <p className="form-notice" aria-live="polite">{notice}</p>
