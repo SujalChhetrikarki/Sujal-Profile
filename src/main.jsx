@@ -20,7 +20,7 @@ const projects = [
   {
     title: "Personal Portfolio",
     description: "A responsive portfolio designed to present skills, projects and contact information clearly.",
-    image: "/assets/img/PROJECT 2.png",
+    image: "/img/PROJECT 2.png",
     href: "/profile.html",
     action: "View project",
   },
