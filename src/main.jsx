@@ -98,7 +98,7 @@ function App() {
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     localStorage.setItem("theme", dark ? "dark" : "light");
     const themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.setAttribute("content", dark ? "#151715" : "#ffffff");
+    if (themeColor) themeColor.setAttribute("content", dark ? "#111827" : "#ffffff");
   }, [dark]);
 
   const sendMessage = (event) => {

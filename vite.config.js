@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import { copyFileSync } from "node:fs";
+import { copyFileSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
 
 export default defineConfig({
@@ -10,6 +10,7 @@ export default defineConfig({
     {
       name: "copy-custom-domain",
       closeBundle() {
+        mkdirSync(resolve("dist"), { recursive: true });
         copyFileSync(resolve("CNAME"), resolve("dist", "CNAME"));
       },
     },
