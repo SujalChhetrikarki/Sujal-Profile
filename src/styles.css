@@ -98,7 +98,18 @@ button, input, textarea { font: inherit; }
 .hero { min-height: 690px; display: flex; align-items: center; padding-top: 72px; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 64px; }
 .eyebrow { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 13px; font-weight: 600; margin: 0 0 22px; }
-.eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: #65a77d; box-shadow: 0 0 0 5px var(--accent-soft); }
+.eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: #65a77d; box-shadow: 0 0 0 0 var(--accent-soft); animation: availability-pulse 1.8s ease-out infinite; }
+
+@keyframes availability-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(101, 167, 125, .75); }
+  55% { box-shadow: 0 0 0 7px rgba(101, 167, 125, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(101, 167, 125, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eyebrow span { animation: none; box-shadow: 0 0 0 5px var(--accent-soft); }
+  .status-dot { animation: none; box-shadow: 0 0 0 4px var(--accent-soft); }
+}
 .hero h1 { margin: 0; font-family: "Manrope", sans-serif; font-size: clamp(60px, 7vw, 92px); line-height: .91; letter-spacing: -.065em; font-weight: 600; }
 .hero h1 em { color: var(--accent); font-style: normal; }
 .intro { max-width: 520px; margin: 28px 0 32px; color: var(--muted); font-size: 19px; line-height: 1.65; }
@@ -111,7 +122,7 @@ button, input, textarea { font: inherit; }
 .portrait-frame { height: 480px; overflow: hidden; border-radius: 6px; background: var(--accent-soft); }
 .portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; filter: saturate(.82); }
 .status-card { position: absolute; left: -42px; bottom: 34px; min-width: 176px; height: 72px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; box-shadow: 0 16px 36px rgba(27, 33, 27, .10); display: flex; align-items: center; gap: 12px; }
-.status-dot { width: 10px; height: 10px; border-radius: 50%; background: #65a77d; }
+.status-dot { width: 10px; height: 10px; border-radius: 50%; background: #65a77d; box-shadow: 0 0 0 0 rgba(101, 167, 125, .75); animation: availability-pulse 1.8s ease-out infinite; }
 .status-card div { display: grid; gap: 2px; }
 .status-card small { color: var(--muted); font-size: 11px; }
 .status-card strong { font-size: 13px; }
