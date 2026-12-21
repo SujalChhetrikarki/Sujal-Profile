@@ -36,7 +36,7 @@ const projects = [
   {
     title: "Rohit Powder Coat & Chemicals",
     description: "A professional landing page for an industrial powder coating and chemical company.",
-    image: "./img/Rohit.png",
+    image: assetUrl("img/Rohit.png"),
     href: "https://rpcc.com.np/",
     action: "Visit website",
   },
